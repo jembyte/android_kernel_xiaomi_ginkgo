@@ -4057,8 +4057,6 @@ CONFIG_MMC_CLKGATE=y
 # CONFIG_MMC_CRYPTO is not set
 
 #
-#
-CONFIG_KSU=y
 # manual integration, no kprobes
 CONFIG_KPROBES=n
 CONFIG_HAVE_KPROBES=y

@@ -135,7 +135,3 @@ clang/
 gcc64/
 gcc32/
 out/
-
-# Ignore KernelSU folders
-KernelSU-Next/
-drivers/kernelsu
